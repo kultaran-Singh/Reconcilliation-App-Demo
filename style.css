@@ -1,0 +1,192 @@
+:root {
+    --primary-purple: #542C83;
+    --dark-purple: #3F1D66;
+    --deep-purple: #32154F;
+    --medium-purple: #68409A;
+    --light-purple: #815CB0;
+    --white: #FFFFFF;
+    --soft-white: #F8F5FB;
+}
+
+html,
+body,
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(
+        145deg,
+        var(--deep-purple) 0%,
+        var(--primary-purple) 50%,
+        var(--medium-purple) 100%
+    );
+    color: white;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+[data-testid="stToolbar"] {
+    color: white;
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 900px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* Hide Streamlit chrome */
+
+#MainMenu,
+footer {
+    visibility: hidden;
+}
+
+/* Branding */
+
+.bank-heading {
+    text-align: center;
+    color: white;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.dashboard-title {
+    text-align: center;
+    color: rgba(255,255,255,0.94);
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.dashboard-subtitle {
+    text-align: center;
+    color: rgba(255,255,255,0.72);
+    font-size: 14px;
+    margin-bottom: 40px;
+}
+
+/* REMOVE giant outer container */
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+}
+
+/* Launcher card */
+
+div[data-testid="stVerticalBlock"] > div[data-testid="stVerticalBlock"] {
+    background: rgba(255
+,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 18px;
+    padding: 24px;
+}
+
+/* Section heading */
+
+.selection-heading {
+    color: white;
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.selection-description {
+    color: rgba(255,255,255,0.82);
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+/* Labels */
+
+div[data-testid="stSelectbox"] label p {
+    color: white;
+    font-weight: 700;
+}
+
+/* Dropdown */
+
+div[data-baseweb="select"] > div {
+    background: white;
+    color: var(--deep-purple);
+    border-radius: 8px;
+}
+
+div[data-baseweb="select"] svg {
+    fill: var(--primary-purple);
+}
+
+/* Selected tool box */
+
+.selected-app {
+    color: white;
+    background: rgba(255,255,255,0.10);
+    border-left: 4px solid white;
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 14px;
+}
+
+/* Buttons */
+
+div[data-testid="stButton"] > button {
+    height: 48px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+div[data-testid="stButton"] > button[kind="primary"] {
+    background: white;
+    color: var(--primary-purple);
+    border: none;
+}
+
+div[data-testid="stButton"] > button[kind="primary"]:hover {
+    background: var(--soft-white);
+    color: var(--dark-purple);
+}
+
+div[data-testid="stButton"] > button[kind="primary"]:disabled {
+    background: rgba(255,255,255,0.45);
+    color: rgba(84,44,131,0.55);
+}
+
+/* Alerts */
+
+div[data-testid="stAlert"] {
+    background: rgba(255,255,255,0.10);
+    border: 1px so
+lid rgba(255,255,255,0.15);
+    color: white;
+}
+
+div[data-testid="stAlert"] p {
+    color: white;
+}
+
+/* Footer */
+
+.portal-footer {
+    text-align: center;
+    color: rgba(255,255,255,0.65);
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+.dashboard-divider {
+    width: 800px;
+    height: 7px;
+
+    margin: 20px auto;
+
+    background: rgba(252, 252, 252, 0.9);
+
+    box-shadow:
+        0 0 8px rgba(240, 239, 239, 0.8);
+
+    border-radius: 0;
+}
