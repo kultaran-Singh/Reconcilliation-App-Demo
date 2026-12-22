@@ -66,7 +66,7 @@ def show_branding_header():
     st.markdown(
         """
         <div class="dashboard-title">
-            Consolidated Reconcilliation Dashboard Demoq
+            Consolidated Reconcilliation Dashboard Demo
         </div>
         """,
         unsafe_allow_html=True
